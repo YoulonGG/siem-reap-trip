@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siem Reap in 2 Days · Low-Budget Route Map</title>
+<meta name="description" content="2-day low-budget Siem Reap plan: a town day and an Angkor sunrise day, with real places, photos, maps and tips.">
+<meta property="og:title" content="Siem Reap in 2 Days · Secret Route Map">
+<meta property="og:description" content="Town day + Angkor sunrise day. Real places, maps and tips.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f1e3;color:#1f2a2e;font-family:Inter,system-ui,sans-serif;line-height:1.45}
+a{color:#1f7a6d}
+.hero{background:#1f2a2e;color:#fff;padding:44px 20px 28px;text-align:center}
+.hero h1{font-family:Nunito,sans-serif;font-weight:800;font-size:clamp(34px,6vw,60px);margin:6px 0 8px;line-height:1.05}
+.hero p{margin:0 auto;max-width:620px;opacity:.9}
+.kicker{font-size:13px;letter-spacing:3px;font-weight:700;text-transform:uppercase;opacity:.85}
+.tabs{position:sticky;top:0;z-index:5;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:12px;background:#1f2a2e}
+.tabs button{font:700 16px Inter,sans-serif;color:#1f2a2e;background:#f7f1e3;padding:12px 22px;border-radius:999px;border:2px solid #fff;cursor:pointer;min-height:44px}
+.tabs button[aria-selected="true"]{background:#f2b33d}
+main{max-width:900px;margin:0 auto;padding:24px 14px 48px;display:flex;flex-direction:column;gap:28px}
+.day{background:#fff8ec;border:3px solid #1f2a2e;border-radius:18px;overflow:hidden}
+.day[hidden]{display:none}
+.dayhead{color:#fff;padding:22px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.dayhead h2{font-family:Nunito,sans-serif;font-weight:800;font-size:clamp(28px,4.5vw,42px);margin:4px 0}
+.dayhead p{margin:0}
+.art{background:#f7f1e3;border:3px solid #1f2a2e;border-radius:14px;padding:6px;line-height:0}
+.art svg{max-width:100%;height:auto}
+.progress{display:flex;align-items:center;gap:12px;padding:14px 20px 0}
+.progress::before{content:"";flex:1;height:12px;border-radius:999px;background:#e6dcc6;order:0}
+.progress .bar{position:absolute;height:12px;border-radius:999px;width:0;transition:width .3s}
+.progress{position:relative}
+.ptext{font-weight:700;font-size:14px;white-space:nowrap}
+.road{list-style:none;margin:0;padding:24px 16px 28px;position:relative}
+.road::before{content:"";position:absolute;left:40px;top:18px;bottom:18px;width:34px;background:#3b3f45;border-left:6px solid #a9cf8a;border-right:6px solid #a9cf8a;border-radius:20px}
+.road::after{content:"";position:absolute;left:56px;top:26px;bottom:26px;border-left:3px dashed #fff}
+.road li{position:relative;z-index:1}
+.pill{background:#1f2a2e;color:#fff;font-weight:700;border-radius:999px;padding:10px 18px;display:inline-block;border:3px solid #1f2a2e}
+.pill.end{margin-top:8px;font-family:Nunito,sans-serif;font-size:18px}
+.stop{display:flex;gap:14px;align-items:flex-start;margin:14px 0}
+.dot{flex:0 0 52px;height:52px;margin-left:15px;border-radius:50%;border:4px solid #fff;box-shadow:0 0 0 3px #1f2a2e;display:flex;align-items:center;justify-content:center}
+.card{flex:1;min-width:0;background:#fff;border:2px solid #1f2a2e;border-radius:14px;box-shadow:5px 5px 0 var(--c)}
+.card summary{list-style:none;cursor:pointer;padding:12px 16px}
+.card summary::-webkit-details-marker{display:none}
+.card[open] .more{display:none}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.time{font-family:Nunito,sans-serif;font-weight:800;font-size:26px;line-height:1;color:var(--c)}
+.tag{margin-left:auto;color:#fff;background:var(--c);font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;text-transform:capitalize}
+.card h3{margin:6px 0 2px;font-size:18px}
+.card p{margin:0;color:#3c4a4f;font-size:15px}
+.more{display:inline-block;margin-top:6px;font-size:13px;font-weight:700;color:var(--c)}
+.body{padding:0 16px 14px}
+figure{margin:0 0 10px}
+figure img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;border:2px solid #1f2a2e;display:block;background:#e6dcc6}
+figcaption{font-size:12px;color:#4a5559;margin-top:4px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:6px;background:#1f2a2e;color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:10px 16px;border-radius:999px;min-height:44px}
+.done{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;padding:10px 14px;border:2px solid #1f2a2e;border-radius:999px;min-height:44px;cursor:pointer}
+.done input{width:18px;height:18px}
+.stop.isdone .card{opacity:.6} .stop.isdone h3{text-decoration:line-through}
+.move{margin:2px 0 2px 86px}
+.move span{display:inline-block;background:#fff;border:2px solid #1f2a2e;border-radius:999px;font-size:13px;font-weight:700;padding:3px 12px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;font-size:14px;font-weight:600}
+.lg{display:flex;align-items:center;gap:6px}
+.ld{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.box{background:#fff;border:2px solid #1f2a2e;border-radius:14px;padding:18px 20px}
+.box h2{font-family:Nunito,sans-serif;font-weight:800;font-size:24px;margin:0 0 10px}
+.box ul{margin:0;padding-left:18px} .box li{margin:4px 0}
+table{width:100%;border-collapse:collapse} td{padding:5px 0;border-bottom:1px dashed #c9bfa8} td:last-child{text-align:right;font-weight:700}
+footer{text-align:center;padding:20px 16px 40px;font-size:13px;color:#4a5559}
+@media (max-width:560px){.road::before{left:26px} .road::after{left:42px} .dot{margin-left:1px;flex-basis:52px} .move{margin-left:72px}}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="kicker">Top secret · low-budget mission</div>
+<h1>Siem Reap in 2 Days</h1>
+<p>Night bus from Phnom Penh, a free bed at Tou's house, one town day and one Angkor sunrise day. Tap any stop for a photo and map.</p>
+</header>
+<nav class="tabs" role="tablist" aria-label="Choose a day">
+<button role="tab" aria-selected="true" data-show="1">Day 1 · Town</button>
+<button role="tab" aria-selected="false" data-show="2">Day 2 · Angkor</button>
+<button role="tab" aria-selected="false" data-show="tips">Budget &amp; tips</button>
+</nav>
+<main>
+<div class="legend" aria-label="Stop types"><span class="lg"><span class="ld" style="background:#d9822b"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21v-6h14v6M8 15v-5h8v5M10 10V6h4v4M12 6V3"/></svg></span>Temple</span><span class="lg"><span class="ld" style="background:#d94f3d"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18a9 9 0 0 1-18 0zM8 7c0-2 2-2 2-4M13 7c0-2 2-2 2-4"/></svg></span>Food</span><span class="lg"><span class="ld" style="background:#7a4e2d"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM16 10h2a2 2 0 0 1 0 4h-2M8 2v3M12 2v3"/></svg></span>Cafe</span><span class="lg"><span class="ld" style="background:#1f7a6d"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L9 6h6zM6 10h12l-3-4H9zM4 15h16l-3-5H7zM6 15v6M18 15v6M3 21h18"/></svg></span>Sight</span><span class="lg"><span class="ld" style="background:#5b6c8f"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19V7M3 14h18v5M21 14a3 3 0 0 0-3-3h-8v3M7 12h.01"/></svg></span>Rest</span><span class="lg"><span class="ld" style="background:#c98a12"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18h18M7 18a5 5 0 0 1 10 0M12 5v3M5 11l2 2M19 11l-2 2M2 22h20"/></svg></span>Sunset</span><span class="lg"><span class="ld" style="background:#b0457a"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16l-2-5H6zM5 9v11h14V9M9 20v-6h6v6"/></svg></span>Market</span></div>
+<section class="day" id="day1" data-day="1">
+<header class="dayhead" style="background:#1f7a6d"><div><div class="kicker">Siem Reap · secret route map</div><h2>Day 1 · Town day</h2><p>Stay at Tou's house · free bed, more money for food!</p></div><div class="art"><svg width="300" height="120" viewBox="0 0 300 120" aria-hidden="true">
+<circle cx="250" cy="34" r="20" fill="#f2b33d"/>
+<path d="M8 104H292" stroke="#1f2a2e" stroke-width="3" stroke-linecap="round"/>
+<path d="M22 104V58h70v46" fill="#e9c58f" stroke="#1f2a2e" stroke-width="2.5"/>
+<path d="M14 60l15-22h56l15 22z" fill="#d94f3d" stroke="#1f2a2e" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M30 60v8M46 60v8M62 60v8M78 60v8" stroke="#f7f1e3" stroke-width="3"/>
+<rect x="40" y="78" width="34" height="26" fill="#1f7a6d" stroke="#1f2a2e" stroke-width="2"/>
+<path d="M120 104V56" stroke="#1f2a2e" stroke-width="3"/>
+<path d="M120 56q-16-2-26 9M120 56q16-2 26 9M120 56q-7-14-21-16M120 56q7-14 21-16" stroke="#3f8f4f" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M170 92h70l10-14h-44l-8-14h-20z" fill="#f2b33d" stroke="#1f2a2e" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M168 70h46v-14h-46z" fill="#1f7a6d" stroke="#1f2a2e" stroke-width="2.5"/>
+<circle cx="184" cy="96" r="8" fill="#1f2a2e"/><circle cx="234" cy="96" r="8" fill="#1f2a2e"/>
+<circle cx="184" cy="96" r="3" fill="#f7f1e3"/><circle cx="234" cy="96" r="3" fill="#f7f1e3"/>
+</svg></div></header>
+<div class="progress"><div class="bar" style="background:#1f7a6d"></div><span class="ptext">0 / 8 done</span></div>
+<ol class="road"><li class="pill">START · 6:30 · Bus arrives · go to Tou's house, shower</li>
+<li class="stop">
+<div class="dot" style="background:#d94f3d"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18a9 9 0 0 1-18 0zM8 7c0-2 2-2 2-4M13 7c0-2 2-2 2-4"/></svg></div>
+<details class="card" style="--c:#d94f3d">
+<summary><div class="row"><span class="time">7:30</span><span class="tag">Stop 1 · food</span></div><h3>Breakfast at Phsar Leu</h3><p>Big local market on NR6 · num banh chok ~$1</p><span class="more">Tap for photo &amp; map</span></summary>
+<div class="body"><figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Siemreaptradlmarket.jpg?width=900" alt="Breakfast at Phsar Leu" onerror="this.closest('figure').remove()"><figcaption>Example photo · <a href="https://commons.wikimedia.org/wiki/File:Siemreaptradlmarket.jpg" target="_blank" rel="noopener">Wikimedia Commons (author &amp; licence)</a></figcaption></figure><div class="actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Phsar+Leu+Market+Siem+Reap" target="_blank" rel="noopener">Open in Google Maps</a><label class="done"><input type="checkbox" data-id="d1s1"> Done</label></div></div>
+</details>
+</li>
+<li class="move"><span>tuk-tuk 10 min</span></li>
+<li class="stop">
+<div class="dot" style="background:#1f7a6d"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L9 6h6zM6 10h12l-3-4H9zM4 15h16l-3-5H7zM6 15v6M18 15v6M3 21h18"/></svg></div>
+<details class="card" style="--c:#1f7a6d">
+<summary><div class="row"><span class="time">9:00</span><span class="tag">Stop 2 · sight</span></div><h3>Artisans Angkor</h3><p>Free tour of stone, wood &amp; silk workshops</p><span class="more">Tap for photo &amp; map</span></summary>
+<div class="body"><div class="actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Artisans+Angkor+Siem+Reap" target="_blank" rel="noopener">Open in Google Maps</a><label class="done"><input type="checkbox" data-id="d1s2"> Done</label></div></div>
+</details>
+</li>
+<li class="move"><span>tuk-tuk 10 min</span></li>
+<li class="stop">
+<div class="dot" style="background:#7a4e2d"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM16 10h2a2 2 0 0 1 0 4h-2M8 2v3M12 2v3"/></svg></div>
+<details class="card" style="--c:#7a4e2d">
+<summary><div class="row"><span class="time">10:30</span><span class="tag">Stop 3 · cafe</span></div><h3>Tang Mouy Coffee</h3><p>Riverside roaster · cool AC break</p><span class="more">Tap for photo &amp; map</span></summary>
+<div class="body"><figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Siem_Reap_river.JPG?width=900" alt="Tang Mouy Coffee" onerror="this.closest('figure').remove()"><figcaption>Example photo · <a href="https://commons.wikimedia.org/wiki/File:Siem_Reap_river.JPG" target="_blank" rel="noopener">Wikimedia Commons (author &amp; licence)</a></figcaption></figure><div class="actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Tang+Mouy+Coffee+Siem+Reap" target="_blank" rel="noopener">Open in Google Maps</a><label class="done"><input type="checkbox" data-id="d1s3"> Done</label></div></div>
+</details>
+</li>
+<li class="move"><span>walk 10 min</span></li>
+<li class="stop">
+<div class="dot" style="background:#d94f3d"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18a9 9 0 0 1-18 0zM8 7c0-2 2-2 2-4M13 7c0-2 2-2 2-4"/></svg></div>
+<details class="card" style="--c:#d94f3d">
+<summary><div class="row"><span class="time">12:00</span><span class="tag">Stop 4 · food</span></div><h3>Lunch at Jomno Street Food</h3><p>Wat Damnak area · Siem Reap street-food dishes</p><span class="more">Tap for photo &amp; map</span></summary>
+<div class="body"><div class="actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Jomno+Street+Food+Siem+Reap" target="_blank" rel="noopener">Open in Google Maps</a><label class="done"><input type="checkbox" data-id="d1s4"> Done</label></div></div>
+</details>
+</li>
+<li class="move"><span>tuk-tuk 10 min</span></li>
+<li class="stop">
+<div class="dot" style="background:#5b6c8f"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19V7M3 14h18v5M21 14a3 3 0 0 0-3-3h-8v3M7 12h.01"/></svg></div>
+<details class="card" style="--c:#5b6c8f">
+<summary><div class="row"><span class="time">13:30</span><span class="tag">Stop 5 · rest</span></div><h3>Rest at Tou's house</h3><p>Skip the hottest hours</p><span class="more">Tap for photo &amp; map</span></summary>
+<div class="body"><div class="actions"><label class="done"><input type="checkbox" data-id="d1s5"> Done</label></div></div>
+</details>
+</li>
+<li class="move"><span>tuk-tuk 10 min</span></li>
+<li class="stop">
+<div class="dot" style="background:#7a4e2d"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM16 10h2a2 2 0 0 1 0 4h-2M8 2v3M12 2v3"/></svg></div>
+<details class="card" style="--c:#7a4e2d">
+<summary><div class="row"><span class="time">15:30</span><span class="tag">Stop 6 · cafe</span></div><h3>Wat Bo &amp; Street 26</h3><p>Old pagoda + Snack &amp; Relax garden cafe</p><span class="more">Tap for photo &amp; map</span></summary>
+<div class="body"><figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Wat_Bo.jpg?width=900" alt="Wat Bo &amp; Street 26" onerror="this.closest('figure').remove()"><figcaption>Example photo · <a href="https://commons.wikimedia.org/wiki/File:Wat_Bo.jpg" target="_blank" rel="noopener">Wikimedia Commons (author &amp; licence)</a></figcaption></figure><div class="actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Wat+Bo+Siem+Reap" target="_blank" rel="noopener">Open in Google Maps</a><label class="done"><input type="checkbox" data-id="d1s6"> Done</label></div></div>
+</details>
+</li>
+<li class="move"><span>tuk-tuk 30 min</span></li>
+<li class="stop">
+<div class="dot" style="background:#c98a12"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18h18M7 18a5 5 0 0 1 10 0M12 5v3M5 11l2 2M19 11l-2 2M2 22h20"/></svg></div>
+<details class="card" style="--c:#c98a12">
+<summary><div class="row"><span class="time">17:00</span><span class="tag">Stop 7 · sunset</span></div><h3>West Baray sunset</h3><p>Huge ancient lake · free, no ticket · local picnic spot</p><span class="more">Tap for photo &amp; map</span></summary>
+<div class="body"><figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Westernbaray2.jpg?width=900" alt="West Baray sunset" onerror="this.closest('figure').remove()"><figcaption>Example photo · <a href="https://commons.wikimedia.org/wiki/File:Westernbaray2.jpg" target="_blank" rel="noopener">Wikimedia Commons (author &amp; licence)</a></figcaption></figure><div class="actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=West+Baray+Siem+Reap" target="_blank" rel="noopener">Open in Google Maps</a><label class="done"><input type="checkbox" data-id="d1s7"> Done</label></div></div>
+</details>
+</li>
+<li class="move"><span>tuk-tuk 30 min</span></li>
+<li class="stop">
+<div class="dot" style="background:#b0457a"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16l-2-5H6zM5 9v11h14V9M9 20v-6h6v6"/></svg></div>
+<details class="card" style="--c:#b0457a">
+<summary><div class="row"><span class="time">19:00</span><span class="tag">Stop 8 · market</span></div><h3>Angkor Night Market</h3><p>Then river street food by Art Market Bridge</p><span class="more">Tap for photo &amp; map</span></summary>
+<div class="body"><figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Siem_Reap_Night_Market_Bridge.jpg?width=900" alt="Angkor Night Market" onerror="this.closest('figure').remove()"><figcaption>Example photo · <a href="https://commons.wikimedia.org/wiki/File:Siem_Reap_Night_Market_Bridge.jpg" target="_blank" rel="noopener">Wikimedia Commons (author &amp; licence)</a></figcaption></figure><div class="actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Angkor+Night+Market+Siem+Reap" target="_blank" rel="noopener">Open in Google Maps</a><label class="done"><input type="checkbox" data-id="d1s8"> Done</label></div></div>
+</details>
+</li>
+<li class="pill end" style="background:#1f7a6d">FINISH · Back to Tou's house · sleep early, alarm 4:00!</li></ol>
+</section>
+<section class="day" id="day2" data-day="2">
+<header class="dayhead" style="background:#c4621d"><div><div class="kicker">Siem Reap · secret route map</div><h2>Day 2 · Angkor sunrise</h2><p>One tuk-tuk for the day (~$15–20, agree first) · Khmer ID = free entry</p></div><div class="art"><svg width="300" height="120" viewBox="0 0 300 120" aria-hidden="true">
+<rect x="0" y="0" width="300" height="84" rx="10" fill="#fbd9a8"/>
+<circle cx="150" cy="66" r="34" fill="#f2b33d"/>
+<path d="M54 82L54 60Q59.0 58 64 40Q69.0 58 74 60L74 82Z" fill="#5a3b4d"/><path d="M226 82L226 60Q231.0 58 236 40Q241.0 58 246 60L246 82Z" fill="#5a3b4d"/><path d="M91 82L91 60Q97.5 44 104 26Q110.5 44 117 60L117 82Z" fill="#3d2a38"/><path d="M183 82L183 60Q189.5 44 196 26Q202.5 44 209 60L209 82Z" fill="#3d2a38"/><path d="M133 82L133 60Q141.5 26 150 8Q158.5 26 167 60L167 82Z" fill="#2b1d28"/>
+<rect x="40" y="80" width="220" height="8" fill="#2b1d28"/>
+<rect x="0" y="88" width="300" height="30" rx="6" fill="#7fb3c4"/>
+<path d="M40 96H260M70 104H230M110 111H190" stroke="#f2b33d" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+</svg></div></header>
+<div class="progress"><div class="bar" style="background:#c4621d"></div><span class="ptext">0 / 8 done</span></div>
+<ol class="road"><li class="pill">START · 4:00 · Leave Tou's house (foreigners: pass at Road 60)</li>
+<li class="stop">
+<div class="dot" style="background:#d9822b"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21v-6h14v6M8 15v-5h8v5M10 10V6h4v4M12 6V3"/></svg></div>
+<details class="card" style="--c:#d9822b">
+<summary><div class="row"><span class="time">4:30</span><span class="tag">Stop 1 · temple</span></div><h3>Angkor Wat sunrise</h3><p>Stand by the north lotus pond</p><span class="more">Tap for photo &amp; map</span></summary>
+<div class="body"><figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Angkor_Sunrise_Silhouette.JPG?width=900" alt="Angkor Wat sunrise" onerror="this.closest('figure').remove()"><figcaption>Example photo · <a href="https://commons.wikimedia.org/wiki/File:Angkor_Sunrise_Silhouette.JPG" target="_blank" rel="noopener">Wikimedia Commons (author &amp; licence)</a></figcaption></figure><div class="actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Angkor+Wat" target="_blank" rel="noopener">Open in Google Maps</a><label class="done"><input type="checkbox" data-id="d2s1"> Done</label></div></div>
+</details>
+</li>
+<li class="move"><span>walk 5 min</span></li>
+<li class="stop">
+<div class="dot" style="background:#d94f3d"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18a9 9 0 0 1-18 0zM8 7c0-2 2-2 2-4M13 7c0-2 2-2 2-4"/></svg></div>
+<details class="card" style="--c:#d94f3d">
+<summary><div class="row"><span class="time">6:30</span><span class="tag">Stop 2 · food</span></div><h3>Breakfast stalls</h3><p>Opposite Angkor Wat entrance</p><span class="more">Tap for photo &amp; map</span></summary>
+<div class="body"><div class="actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Angkor+Wat+west+entrance" target="_blank" rel="noopener">Open in Google Maps</a><label class="done"><input type="checkbox" data-id="d2s2"> Done</label></div></div>
+</details>
+</li>
+<li class="move"><span>tuk-tuk 10 min</span></li>
+<li class="stop">
+<div class="dot" style="background:#d9822b"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21v-6h14v6M8 15v-5h8v5M10 10V6h4v4M12 6V3"/></svg></div>
+<details class="card" style="--c:#d9822b">
+<summary><div class="row"><span class="time">7:30</span><span class="tag">Stop 3 · temple</span></div><h3>Bayon, Angkor Thom</h3><p>Giant smiling stone faces</p><span class="more">Tap for photo &amp; map</span></summary>
+<div class="body"><figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Faces_Of_Bayon.jpg?width=900" alt="Bayon, Angkor Thom" onerror="this.closest('figure').remove()"><figcaption>Example photo · <a href="https://commons.wikimedia.org/wiki/File:Faces_Of_Bayon.jpg" target="_blank" rel="noopener">Wikimedia Commons (author &amp; licence)</a></figcaption></figure><div class="actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Bayon+Temple" target="_blank" rel="noopener">Open in Google Maps</a><label class="done"><input type="checkbox" data-id="d2s3"> Done</label></div></div>
+</details>
+</li>
+<li class="move"><span>walk 5 min</span></li>
+<li class="stop">
+<div class="dot" style="background:#d9822b"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21v-6h14v6M8 15v-5h8v5M10 10V6h4v4M12 6V3"/></svg></div>
+<details class="card" style="--c:#d9822b">
+<summary><div class="row"><span class="time">9:00</span><span class="tag">Stop 4 · temple</span></div><h3>Baphuon &amp; Terrace of the Elephants</h3><p>Short walk, same complex</p><span class="more">Tap for photo &amp; map</span></summary>
+<div class="body"><figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Terrace_of_the_Elephants_%286202468886%29.jpg?width=900" alt="Baphuon &amp; Terrace of the Elephants" onerror="this.closest('figure').remove()"><figcaption>Example photo · <a href="https://commons.wikimedia.org/wiki/File:Terrace_of_the_Elephants_%286202468886%29.jpg" target="_blank" rel="noopener">Wikimedia Commons (author &amp; licence)</a></figcaption></figure><div class="actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Terrace+of+the+Elephants" target="_blank" rel="noopener">Open in Google Maps</a><label class="done"><input type="checkbox" data-id="d2s4"> Done</label></div></div>
+</details>
+</li>
+<li class="move"><span>tuk-tuk 15 min</span></li>
+<li class="stop">
+<div class="dot" style="background:#d9822b"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21v-6h14v6M8 15v-5h8v5M10 10V6h4v4M12 6V3"/></svg></div>
+<details class="card" style="--c:#d9822b">
+<summary><div class="row"><span class="time">10:30</span><span class="tag">Stop 5 · temple</span></div><h3>Ta Prohm</h3><p>The tree-root temple</p><span class="more">Tap for photo &amp; map</span></summary>
+<div class="body"><figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Taprohmroots01.JPG?width=900" alt="Ta Prohm" onerror="this.closest('figure').remove()"><figcaption>Example photo · <a href="https://commons.wikimedia.org/wiki/File:Taprohmroots01.JPG" target="_blank" rel="noopener">Wikimedia Commons (author &amp; licence)</a></figcaption></figure><div class="actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Ta+Prohm" target="_blank" rel="noopener">Open in Google Maps</a><label class="done"><input type="checkbox" data-id="d2s5"> Done</label></div></div>
+</details>
+</li>
+<li class="move"><span>tuk-tuk 10 min</span></li>
+<li class="stop">
+<div class="dot" style="background:#d94f3d"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18a9 9 0 0 1-18 0zM8 7c0-2 2-2 2-4M13 7c0-2 2-2 2-4"/></svg></div>
+<details class="card" style="--c:#d94f3d">
+<summary><div class="row"><span class="time">12:30</span><span class="tag">Stop 6 · food</span></div><h3>Lunch at Srah Srang</h3><p>Food stalls by the royal pond</p><span class="more">Tap for photo &amp; map</span></summary>
+<div class="body"><figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Srah_Srang.JPG?width=900" alt="Lunch at Srah Srang" onerror="this.closest('figure').remove()"><figcaption>Example photo · <a href="https://commons.wikimedia.org/wiki/File:Srah_Srang.JPG" target="_blank" rel="noopener">Wikimedia Commons (author &amp; licence)</a></figcaption></figure><div class="actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Srah+Srang" target="_blank" rel="noopener">Open in Google Maps</a><label class="done"><input type="checkbox" data-id="d2s6"> Done</label></div></div>
+</details>
+</li>
+<li class="move"><span>tuk-tuk 30 min</span></li>
+<li class="stop">
+<div class="dot" style="background:#5b6c8f"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19V7M3 14h18v5M21 14a3 3 0 0 0-3-3h-8v3M7 12h.01"/></svg></div>
+<details class="card" style="--c:#5b6c8f">
+<summary><div class="row"><span class="time">13:30</span><span class="tag">Stop 7 · rest</span></div><h3>Tou's house · shower &amp; pack</h3><p>Rest before sunset</p><span class="more">Tap for photo &amp; map</span></summary>
+<div class="body"><div class="actions"><label class="done"><input type="checkbox" data-id="d2s7"> Done</label></div></div>
+</details>
+</li>
+<li class="move"><span>tuk-tuk 20 min</span></li>
+<li class="stop">
+<div class="dot" style="background:#d9822b"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21v-6h14v6M8 15v-5h8v5M10 10V6h4v4M12 6V3"/></svg></div>
+<details class="card" style="--c:#d9822b">
+<summary><div class="row"><span class="time">16:30</span><span class="tag">Stop 8 · temple</span></div><h3>Phnom Bakheng sunset</h3><p>Hilltop temple · closes 7 pm</p><span class="more">Tap for photo &amp; map</span></summary>
+<div class="body"><figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Phnom_Bakheng.jpg?width=900" alt="Phnom Bakheng sunset" onerror="this.closest('figure').remove()"><figcaption>Example photo · <a href="https://commons.wikimedia.org/wiki/File:Phnom_Bakheng.jpg" target="_blank" rel="noopener">Wikimedia Commons (author &amp; licence)</a></figcaption></figure><div class="actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Phnom+Bakheng" target="_blank" rel="noopener">Open in Google Maps</a><label class="done"><input type="checkbox" data-id="d2s8"> Done</label></div></div>
+</details>
+</li>
+<li class="pill end" style="background:#c4621d">FINISH · Dinner by the river · night bus home</li></ol>
+</section>
+<section id="tips" class="grid" hidden>
+<div class="box"><h2>Budget (per person)</h2><table><tbody>
+<tr><td>Bus Phnom Penh ⇄ Siem Reap</td><td>~$20–30</td></tr>
+<tr><td>Sleep at Tou's house</td><td>$0</td></tr>
+<tr><td>Tuk-tuks, 2 days</td><td>~$25–35</td></tr>
+<tr><td>Food &amp; coffee</td><td>~$20–25</td></tr>
+<tr><td>Angkor pass (Khmer ID)</td><td>Free</td></tr>
+<tr><td><b>Total</b></td><td>≈ $65–90</td></tr></tbody></table>
+<p style="font-size:13px;margin:8px 0 0">Rough prices — check the bus app and agree tuk-tuk fares first.</p></div>
+<div class="box"><h2>Angkor pass</h2><ul>
+<li>Cambodian citizens: free with ID card.</li><li>Foreigners: $37 for 1 day.</li>
+<li>Buy only at <a href="https://www.angkorenterprise.gov.kh/" target="_blank" rel="noopener">angkorenterprise.gov.kh</a> or the Road 60 office.</li>
+<li>Cover shoulders and knees.</li></ul></div>
+<div class="box"><h2>Secret tips</h2><ul>
+<li>Agree the tuk-tuk price before you get in.</li><li>Carry riel for street food.</li>
+<li>Water, hat, sunscreen, power bank for Day 2.</li><li>Rest in the afternoon — it's hot.</li>
+<li>Book the bus early; December is busy.</li><li>Bring Tou a small gift!</li></ul></div>
+</section>
+</main>
+<footer>Photos: Wikimedia Commons contributors (example photos, tap the credit for author &amp; licence) · travel times are rough estimates</footer>
+<script>
+(function(){
+  var tabs=document.querySelectorAll('.tabs button');
+  var views={"1":document.getElementById('day1'),"2":document.getElementById('day2'),"tips":document.getElementById('tips')};
+  function show(k){
+    tabs.forEach(function(b){b.setAttribute('aria-selected',b.dataset.show===k?'true':'false')});
+    Object.keys(views).forEach(function(v){views[v].hidden=(v!==k)});
+    try{history.replaceState(null,'','#'+(k==='tips'?'tips':'day'+k))}catch(e){}
+  }
+  tabs.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.show);window.scrollTo({top:0,behavior:'smooth'})})});
+  var h=location.hash; show(h==='#day2'?'2':h==='#tips'?'tips':'1');
+  var store={}; try{store=JSON.parse(localStorage.getItem('srdone')||'{}')}catch(e){}
+  function save(){try{localStorage.setItem('srdone',JSON.stringify(store))}catch(e){}}
+  function update(){
+    document.querySelectorAll('.day').forEach(function(d){
+      var boxes=d.querySelectorAll('input[type=checkbox]'),n=0;
+      boxes.forEach(function(c){c.closest('.stop').classList.toggle('isdone',c.checked);if(c.checked)n++});
+      var bar=d.querySelector('.bar'),pr=d.querySelector('.progress');
+      bar.style.width=Math.round((pr.clientWidth-130)*n/boxes.length)+'px';
+      d.querySelector('.ptext').textContent=n+' / '+boxes.length+' done';
+    });
+  }
+  document.querySelectorAll('input[type=checkbox]').forEach(function(c){
+    c.checked=!!store[c.dataset.id];
+    c.addEventListener('change',function(){store[c.dataset.id]=c.checked;save();update()});
+  });
+  window.addEventListener('resize',update); update();
+})();
+</script>
+</body>
+</html>
