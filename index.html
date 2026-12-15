@@ -10,7 +10,7 @@
 <meta property="og:description" content="Town day + Angkor sunrise day. Real places, photos, maps and tips.">
 <meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Angkor_Sunrise_Silhouette.JPG?width=1200">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Kantumruy+Pro:wght@700&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#1a2421;--muted:#55625e;--paper:#faf6ee;--card:#fff;--line:#e6dfd0;--green:#12332c;--sun:#f0a63a}
 *{box-sizing:border-box}
@@ -92,10 +92,30 @@ footer{max-width:980px;margin:0 auto;padding:0 20px 48px;font-size:13px;color:va
  .cap{margin-left:0}
  .hop{margin-left:46px}
 }
+dialog.pop{border:0;padding:0;background:transparent;max-width:min(92vw,420px);width:100%}
+dialog.pop::backdrop{background:rgba(10,24,21,.72);backdrop-filter:blur(4px)}
+.popcard{position:relative;background:#faf6ee;border-radius:24px;padding:34px 24px 24px;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.35);animation:pop .45s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{from{transform:scale(.6) rotate(-4deg);opacity:0}to{transform:none;opacity:1}}
+.stamp{display:inline-block;font:800 13px "Plus Jakarta Sans",sans-serif;letter-spacing:.2em;color:#c8442f;border:3px solid #c8442f;border-radius:8px;padding:4px 12px;transform:rotate(-6deg)}
+.khmer{font-family:"Kantumruy Pro","Noto Sans Khmer",sans-serif;font-weight:700;font-size:clamp(40px,12vw,58px);line-height:1.5;color:#1a2421;margin:14px 0 4px}
+.popsub{margin:0 0 20px;color:#55625e;font-size:15px}
+.popbtn{width:100%;min-height:52px;border:0;border-radius:14px;background:#12332c;color:#fff;font:700 16px Inter,sans-serif;cursor:pointer}
+.popbtn:hover{background:#1c4a40}
+.eye{width:72px;height:72px;margin:0 auto 10px;border-radius:50%;background:#f0a63a;display:flex;align-items:center;justify-content:center}
+@media (prefers-reduced-motion:reduce){.popcard{animation:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
+<dialog class="pop" id="pop" aria-labelledby="popt">
+<div class="popcard">
+<div class="eye"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1a1205" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path d="M4 4l16 16"/></svg></div>
+<span class="stamp">TOP SECRET</span>
+<p class="khmer" id="popt" lang="km">កុំលក់មើល !</p>
+<p class="popsub">Secret Siem Reap trip plan · 2 days</p>
+<button class="popbtn" type="button" id="popok" autofocus>OK, open the plan</button>
+</div>
+</dialog>
 <header class="hero">
 <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Angkor_Sunrise_Silhouette.JPG?width=1600" alt="" onerror="this.remove()">
 <div class="in">
@@ -302,6 +322,9 @@ footer{max-width:980px;margin:0 auto;padding:0 20px 48px;font-size:13px;color:va
  }
  document.querySelectorAll('.done').forEach(function(b){b.addEventListener('click',function(){store[b.dataset.id]=!store[b.dataset.id];save();paint()})});
  paint();
+
+ var pop=document.getElementById('pop');
+ if(pop&&pop.showModal){pop.showModal();window.scrollTo(0,0);document.getElementById('popok').addEventListener('click',function(){pop.close()});pop.addEventListener('click',function(e){if(e.target===pop)pop.close()});}
  var sh=document.getElementById('share');
  sh.addEventListener('click',function(){
   var data={title:'Siem Reap in 2 Days',text:'Our Siem Reap trip plan',url:location.href.split('#')[0]};
